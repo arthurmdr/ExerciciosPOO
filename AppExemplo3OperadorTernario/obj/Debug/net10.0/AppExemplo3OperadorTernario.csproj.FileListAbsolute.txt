@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\bin\Debug\net10.0\AppExemplo3OperadorTernario.exe
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\bin\Debug\net10.0\AppExemplo3OperadorTernario.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\bin\Debug\net10.0\AppExemplo3OperadorTernario.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\bin\Debug\net10.0\AppExemplo3OperadorTernario.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\bin\Debug\net10.0\AppExemplo3OperadorTernario.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\AppExemplo3OperadorTernario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\AppExemplo3OperadorTernario.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\AppExemplo3OperadorTernario.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\AppExemplo3OperadorTernario.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\AppExemplo3OperadorTernario.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\refint\AppExemplo3OperadorTernario.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\AppExemplo3OperadorTernario.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\AppExemplo3OperadorTernario.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo3OperadorTernario\obj\Debug\net10.0\ref\AppExemplo3OperadorTernario.dll
