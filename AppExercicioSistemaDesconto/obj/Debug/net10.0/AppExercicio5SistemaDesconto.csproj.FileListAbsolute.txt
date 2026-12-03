@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\bin\Debug\net10.0\AppExercicio5SistemaDesconto.exe
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\bin\Debug\net10.0\AppExercicio5SistemaDesconto.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\bin\Debug\net10.0\AppExercicio5SistemaDesconto.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\bin\Debug\net10.0\AppExercicio5SistemaDesconto.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\bin\Debug\net10.0\AppExercicio5SistemaDesconto.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\AppExercicio5SistemaDesconto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\AppExercicio5SistemaDesconto.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\AppExercicio5SistemaDesconto.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\AppExercicio5SistemaDesconto.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\AppExercicio5SistemaDesconto.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\refint\AppExercicio5SistemaDesconto.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\AppExercicio5SistemaDesconto.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\AppExercicio5SistemaDesconto.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioSistemaDesconto\obj\Debug\net10.0\ref\AppExercicio5SistemaDesconto.dll
