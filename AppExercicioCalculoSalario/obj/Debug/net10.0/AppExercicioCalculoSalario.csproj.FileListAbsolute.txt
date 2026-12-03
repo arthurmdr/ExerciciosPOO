@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\bin\Debug\net10.0\AppExercicioCalculoSalario.exe
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\bin\Debug\net10.0\AppExercicioCalculoSalario.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\bin\Debug\net10.0\AppExercicioCalculoSalario.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\bin\Debug\net10.0\AppExercicioCalculoSalario.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\bin\Debug\net10.0\AppExercicioCalculoSalario.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\AppExercicioCalculoSalario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\AppExercicioCalculoSalario.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\AppExercicioCalculoSalario.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\AppExercicioCalculoSalario.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\AppExercicioCalculoSalario.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\refint\AppExercicioCalculoSalario.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\AppExercicioCalculoSalario.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\AppExercicioCalculoSalario.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicioCalculoSalario\obj\Debug\net10.0\ref\AppExercicioCalculoSalario.dll
