@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\bin\Debug\net10.0\AppAreaCircunferencia.exe
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\bin\Debug\net10.0\AppAreaCircunferencia.deps.json
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\bin\Debug\net10.0\AppAreaCircunferencia.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\bin\Debug\net10.0\AppAreaCircunferencia.dll
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\bin\Debug\net10.0\AppAreaCircunferencia.pdb
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\AppAreaCircunferencia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\AppAreaCircunferencia.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\AppAreaCircunferencia.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\AppAreaCircunferencia.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\AppAreaCircunferencia.dll
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\refint\AppAreaCircunferencia.dll
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\AppAreaCircunferencia.pdb
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\AppAreaCircunferencia.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppAreaCircunferencia\AppAreaCircunferencia\obj\Debug\net10.0\ref\AppAreaCircunferencia.dll
