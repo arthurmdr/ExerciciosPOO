@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\bin\Debug\net10.0\AppExercicio9PesquisaVetor.exe
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\bin\Debug\net10.0\AppExercicio9PesquisaVetor.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\bin\Debug\net10.0\AppExercicio9PesquisaVetor.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\bin\Debug\net10.0\AppExercicio9PesquisaVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\bin\Debug\net10.0\AppExercicio9PesquisaVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\AppExercicio9PesquisaVetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\AppExercicio9PesquisaVetor.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\AppExercicio9PesquisaVetor.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\AppExercicio9PesquisaVetor.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\AppExercicio9PesquisaVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\refint\AppExercicio9PesquisaVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\AppExercicio9PesquisaVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\AppExercicio9PesquisaVetor.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio9PesquisaVetor\obj\Debug\net10.0\ref\AppExercicio9PesquisaVetor.dll
