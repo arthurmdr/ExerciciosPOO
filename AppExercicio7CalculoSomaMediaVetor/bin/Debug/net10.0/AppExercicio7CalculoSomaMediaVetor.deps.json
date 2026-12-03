@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AppExercicio7CalculoSomaMediaVetor/1.0.0": {
+        "runtime": {
+          "AppExercicio7CalculoSomaMediaVetor.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AppExercicio7CalculoSomaMediaVetor/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

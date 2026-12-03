@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\bin\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.exe
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\bin\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\bin\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\bin\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\bin\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\refint\AppExercicio7CalculoSomaMediaVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\AppExercicio7CalculoSomaMediaVetor.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio7CalculoSomaMediaVetor\obj\Debug\net10.0\ref\AppExercicio7CalculoSomaMediaVetor.dll
