@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\bin\Debug\net10.0\AppExercicio10ClassificacaoVetor.exe
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\bin\Debug\net10.0\AppExercicio10ClassificacaoVetor.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\bin\Debug\net10.0\AppExercicio10ClassificacaoVetor.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\bin\Debug\net10.0\AppExercicio10ClassificacaoVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\bin\Debug\net10.0\AppExercicio10ClassificacaoVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\AppExercicio10ClassificacaoVetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\AppExercicio10ClassificacaoVetor.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\AppExercicio10ClassificacaoVetor.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\AppExercicio10ClassificacaoVetor.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\AppExercicio10ClassificacaoVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\refint\AppExercicio10ClassificacaoVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\AppExercicio10ClassificacaoVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\AppExercicio10ClassificacaoVetor.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio10ClassificacaoVetor\obj\Debug\net10.0\ref\AppExercicio10ClassificacaoVetor.dll
