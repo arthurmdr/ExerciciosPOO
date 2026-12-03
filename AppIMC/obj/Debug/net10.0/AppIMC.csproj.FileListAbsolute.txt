@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\bin\Debug\net10.0\AppIMC.exe
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\bin\Debug\net10.0\AppIMC.deps.json
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\bin\Debug\net10.0\AppIMC.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\bin\Debug\net10.0\AppIMC.dll
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\bin\Debug\net10.0\AppIMC.pdb
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\AppIMC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\AppIMC.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\AppIMC.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\AppIMC.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\AppIMC.dll
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\refint\AppIMC.dll
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\AppIMC.pdb
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\AppIMC.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppIMC\AppIMC\obj\Debug\net10.0\ref\AppIMC.dll
