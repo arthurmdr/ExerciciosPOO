@@ -1,0 +1,700 @@
+[
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.Funcionario1Controller",
+    "Method": "CalcularDecimoTerceiro",
+    "RelativePath": "CalcularDecimoTerceiro",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sexoFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idadeFuncionario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "salarioFuncionario",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "meses",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.Funcionario1Controller",
+    "Method": "CalcularSalarioFerias",
+    "RelativePath": "CalcularFerias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sexoFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idadeFuncionario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "salarioFuncionario",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploPolimorfismoDinamicoController",
+    "Method": "CalcularSalarioDiretor",
+    "RelativePath": "CalcularSalarioDiretor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "horasTrabalhadas",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploPolimorfismoDinamicoController",
+    "Method": "CalcularSalarioEstagiario",
+    "RelativePath": "CalcularSalarioEstagiario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "horasTrabalhadas",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploPolimorfismoDinamicoController",
+    "Method": "CalcularSalarioFuncionarioComum",
+    "RelativePath": "CalcularSalarioFuncionarioComum",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "horasTrabalhadas",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploPolimorfismoDinamicoController",
+    "Method": "CalcularSalarioGerente",
+    "RelativePath": "CalcularSalarioGerente",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "horasTrabalhadas",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploEncapsulamentoContaBancariaController",
+    "Method": "Depositar",
+    "RelativePath": "Depositar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroConta",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "nomeTitular",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "valorDeposito",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploHerancaPessoaController",
+    "Method": "RetornarDadosPessoaFisica",
+    "RelativePath": "RetornaDadosPessoaF\u00EDsica",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomePessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "telefonePessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "enderecoPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "emailPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "cpfPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "dataNascimentoPessoa",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "sexoPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploHerancaPessoaController",
+    "Method": "RetornarDadosPessoaJuridica",
+    "RelativePath": "RetornaDadosPessoaJur\u00EDdica",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomePessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "telefonePessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "enderecoPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "emailPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "cnpjPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "razaoSocialPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nomeFantasiaPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.CarroController",
+    "Method": "RetornarDadosCarro",
+    "RelativePath": "RetornarDadosCarro",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "marcaCarro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "modeloCarro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "placaCarro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "corCarro",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "numeroMarchasCarro",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "anoFabricacaoCarro",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "anoModeloCarro",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "velocidadeCarro",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "estaLigado",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "estaDesligado",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploEncapsulamentoContaBancariaController",
+    "Method": "RetornarDadosConta",
+    "RelativePath": "RetornarDadosConta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroConta",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "nomeTitular",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.Funcionario1Controller",
+    "Method": "RetornarDadosFuncionario",
+    "RelativePath": "RetornarDadosFuncionario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomeFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "sexoFuncionario",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idadeFuncionario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "salarioFuncionario",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploHerancaPessoaController",
+    "Method": "RetornarDadosPessoa",
+    "RelativePath": "RetornarDadosPessoa",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nomePessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "telefonePessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "enderecoPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "emailPessoa",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploEncapsulamentoContaBancariaController",
+    "Method": "Sacar",
+    "RelativePath": "Sacar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numeroConta",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "nomeTitular",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "valorSaque",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploPolimorfismoEstaticoController",
+    "Method": "Soma2Inteiros",
+    "RelativePath": "Soma de 2 Valores Inteiros",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numero1Usuario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "numero2Usuario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploPolimorfismoEstaticoController",
+    "Method": "Soma2Reais",
+    "RelativePath": "Soma de 2 Valores Reais",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numero1Usuario",
+        "Type": "System.Double",
+        "IsRequired": false
+      },
+      {
+        "Name": "numero2Usuario",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.ExemploPolimorfismoEstaticoController",
+    "Method": "Soma3Inteiros",
+    "RelativePath": "Soma de 3 Valores Inteiros",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "numero1Usuario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "numero2Usuario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "numero3Usuario",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "WebApiExemplosPOOESW.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[WebApiExemplosPOOESW.WeatherForecast, WebApiExemplosPOOESW, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
