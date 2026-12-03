@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\bin\Debug\net10.0\AppExemplo9Vetores.exe
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\bin\Debug\net10.0\AppExemplo9Vetores.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\bin\Debug\net10.0\AppExemplo9Vetores.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\bin\Debug\net10.0\AppExemplo9Vetores.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\bin\Debug\net10.0\AppExemplo9Vetores.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\AppExemplo9Vetores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\AppExemplo9Vetores.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\AppExemplo9Vetores.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\AppExemplo9Vetores.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\AppExemplo9Vetores.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\refint\AppExemplo9Vetores.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\AppExemplo9Vetores.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\AppExemplo9Vetores.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo9Vetores\obj\Debug\net10.0\ref\AppExemplo9Vetores.dll
