@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\AppExercicio2FaixaEtaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\AppExercicio2FaixaEtaria.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\AppExercicio2FaixaEtaria.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\AppExercicio2FaixaEtaria.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\bin\Debug\net10.0\AppExercicio2FaixaEtaria.exe
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\bin\Debug\net10.0\AppExercicio2FaixaEtaria.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\bin\Debug\net10.0\AppExercicio2FaixaEtaria.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\bin\Debug\net10.0\AppExercicio2FaixaEtaria.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\bin\Debug\net10.0\AppExercicio2FaixaEtaria.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\AppExercicio2FaixaEtaria.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\refint\AppExercicio2FaixaEtaria.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\AppExercicio2FaixaEtaria.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\AppExercicio2FaixaEtaria.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio2FaixaEtaria\obj\Debug\net10.0\ref\AppExercicio2FaixaEtaria.dll
