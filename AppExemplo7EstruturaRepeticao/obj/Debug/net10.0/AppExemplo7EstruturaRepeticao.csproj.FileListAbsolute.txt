@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\bin\Debug\net10.0\AppExemplo7EstruturaRepeticao.exe
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\bin\Debug\net10.0\AppExemplo7EstruturaRepeticao.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\bin\Debug\net10.0\AppExemplo7EstruturaRepeticao.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\bin\Debug\net10.0\AppExemplo7EstruturaRepeticao.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\bin\Debug\net10.0\AppExemplo7EstruturaRepeticao.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\AppExemplo7EstruturaRepeticao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\AppExemplo7EstruturaRepeticao.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\AppExemplo7EstruturaRepeticao.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\AppExemplo7EstruturaRepeticao.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\AppExemplo7EstruturaRepeticao.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\refint\AppExemplo7EstruturaRepeticao.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\AppExemplo7EstruturaRepeticao.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\AppExemplo7EstruturaRepeticao.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo7EstruturaRepeticao\obj\Debug\net10.0\ref\AppExemplo7EstruturaRepeticao.dll
