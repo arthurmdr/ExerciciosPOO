@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\bin\Debug\net10.0\AppExemplo5SelecaoCaso.exe
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\bin\Debug\net10.0\AppExemplo5SelecaoCaso.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\bin\Debug\net10.0\AppExemplo5SelecaoCaso.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\bin\Debug\net10.0\AppExemplo5SelecaoCaso.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\bin\Debug\net10.0\AppExemplo5SelecaoCaso.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\AppExemplo5SelecaoCaso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\AppExemplo5SelecaoCaso.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\AppExemplo5SelecaoCaso.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\AppExemplo5SelecaoCaso.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\AppExemplo5SelecaoCaso.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\refint\AppExemplo5SelecaoCaso.dll
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\AppExemplo5SelecaoCaso.pdb
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\AppExemplo5SelecaoCaso.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExemplo3OperadorTernario\AppExemplo5SelecaoCaso\obj\Debug\net10.0\ref\AppExemplo5SelecaoCaso.dll
