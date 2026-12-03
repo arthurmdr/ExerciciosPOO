@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\arthur.menezesr\\source\\repos\\AppExercicioRevisaoLogica\\AppExercicio2FaixaEtaria\\AppExercicio2FaixaEtaria.csproj",
+      "projectUniqueName": "C:\\Users\\arthur.menezesr\\source\\repos\\WebApiExercicioRevisaoLogica\\AppExercicio2FaixaEtaria\\AppExercicio2FaixaEtaria.csproj",
       "projectName": "AppExercicio2FaixaEtaria",
-      "projectPath": "C:\\Users\\arthur.menezesr\\source\\repos\\AppExercicioRevisaoLogica\\AppExercicio2FaixaEtaria\\AppExercicio2FaixaEtaria.csproj",
+      "projectPath": "C:\\Users\\arthur.menezesr\\source\\repos\\WebApiExercicioRevisaoLogica\\AppExercicio2FaixaEtaria\\AppExercicio2FaixaEtaria.csproj",
       "packagesPath": "C:\\Users\\arthur.menezesr\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\arthur.menezesr\\source\\repos\\AppExercicioRevisaoLogica\\AppExercicio2FaixaEtaria\\obj\\",
+      "outputPath": "C:\\Users\\arthur.menezesr\\source\\repos\\WebApiExercicioRevisaoLogica\\AppExercicio2FaixaEtaria\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
