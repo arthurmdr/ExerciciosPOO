@@ -1,0 +1,14 @@
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\AppExercicio6ExibicaoVetor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\AppExercicio6ExibicaoVetor.AssemblyInfoInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\AppExercicio6ExibicaoVetor.AssemblyInfo.cs
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\AppExercicio6ExibicaoVetor.csproj.CoreCompileInputs.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\bin\Debug\net10.0\AppExercicio6ExibicaoVetor.exe
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\bin\Debug\net10.0\AppExercicio6ExibicaoVetor.deps.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\bin\Debug\net10.0\AppExercicio6ExibicaoVetor.runtimeconfig.json
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\bin\Debug\net10.0\AppExercicio6ExibicaoVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\bin\Debug\net10.0\AppExercicio6ExibicaoVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\AppExercicio6ExibicaoVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\refint\AppExercicio6ExibicaoVetor.dll
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\AppExercicio6ExibicaoVetor.pdb
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\AppExercicio6ExibicaoVetor.genruntimeconfig.cache
+C:\Users\arthur.menezesr\source\repos\AppExercicioRevisaoLogica\AppExercicio6ExibicaoVetor\obj\Debug\net10.0\ref\AppExercicio6ExibicaoVetor.dll
